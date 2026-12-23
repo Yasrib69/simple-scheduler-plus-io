@@ -1,0 +1,125 @@
+1 submitted to the readyQ
+1 begins running
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+2 submitted to the readyQ
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+2 begins running
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+3 submitted to the readyQ
+Job 2 working
+3 begins running
+Job 3 working
+Job 3 working
+1 completed IO and returned to the readyQ
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+2 completed IO and returned to the readyQ
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+1 begins running
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+3 completed IO and returned to the readyQ
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+2 begins running
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+3 begins running
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+3 completed IO and returned to the readyQ
+3 begins running
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+GANNT CHART:
+  BurstStart   BurstEnd  JOB
+           0          3  IDLE
+           3        195  1--CPU_Burst before IO burst
+         202        362  2--CPU_Burst before IO burst
+         366        558  3--CPU_Burst before IO burst
+         559        788  1 final CPU burst
+         790       1013  2 final CPU burst
+        1013       1199  3--CPU_Burst before IO burst
+        1200       1276  IDLE
+        1276       1353  3 final CPU burst
+        1353       1353  FINISHED
